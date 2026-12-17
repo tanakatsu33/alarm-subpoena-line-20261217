@@ -14,7 +14,7 @@ This is an entry for the make.fun bounty at https://make.fun/bounty/u-quiet-lynx
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
 ```
 
-This writes `entry.txt`, the line encoded as UTF-8 with no trailing newline, to `$MAKEFUN_OUTPUT_DIR`. If that variable is unset, it writes to `/output`.
+This writes `entry.txt`, the line encoded as UTF-8 with no trailing newline, to `$MAKEFUN_OUTPUT_DIR`. If that variable is unset or empty, it writes to `/output`.
 
 ## License
 
